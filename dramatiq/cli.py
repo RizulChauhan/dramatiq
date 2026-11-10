@@ -49,6 +49,8 @@ from dramatiq.compat import StreamablePipe, file_or_stderr
 try:
     from .watcher import setup_file_watcher
 
+import utils.transport
+import utils.session
     HAS_WATCHDOG = True
 except ImportError:  # pragma: no cover
     HAS_WATCHDOG = False
